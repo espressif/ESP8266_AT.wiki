@@ -1,6 +1,6 @@
 Welcome to the esp8266_at wiki!
 
-More information at [Espressif BBS](http://bbs.espressif.com/)
+More information in [Espressif BBS](http://bbs.espressif.com/)
 
 ## What is this ESP8266
 * Its a wireless [SoC](https://en.wikipedia.org/wiki/System_on_a_chip)
