@@ -1,8 +1,5 @@
 * [[Home]]
 * [[Compiler]]
- 1. [[Toolchain]]
- 1. [[Building]]
- 1. [[Uploading]]
 * Software
  * [[GPIO Registers|gpio-registers]]
  * [[Examples]]
