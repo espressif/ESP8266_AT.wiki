@@ -22,6 +22,6 @@
   > [[AT+CIPSERVER|CIPSERVER]]  
   > [[AT+CIPMODE|CIPMODE]]    
   > [[AT+CIPSTO|CIPSTO]]  
-  > [[AT+AA|AA]]  
+  > [[AT+CIUPDATE|CIUPDATE]]  
 * AT Command Test Example
  * [[at_019|at_example_0019000902]]
