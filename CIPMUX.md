@@ -8,3 +8,6 @@
 mode:  
 0  single connection  
        1  multiple connection   
+  
+**NOTE**  
+This mode can only be changed after all connections are disconnected. If server is started, reboot is required.
