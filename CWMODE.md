@@ -5,7 +5,7 @@
 |Query|AT+CWMODE?|+CWMODE:mode   OK|  
 |Execute|AT+CWMODE=mode|OK|  
 
-**Parameter**    
+**Parameter Description**    
 mode：  
 1  means Station mode  
 2  means AP mode  
