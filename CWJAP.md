@@ -2,7 +2,7 @@
   
 |Type|Instruction|Response|Function  
 |-----|:-----:|:-----:|-----|  
-|Query|AT+CWJAP?|+ CWJAP:ssid   OK|Query AP’s info which is connect by ESP8266.|  
+|Query|AT+CWJAP?|+ CWJAP:ssid OK|Query AP’s info which is connect by ESP8266.|  
 |execute|AT+CWJAP=ssid,pwd|OK|Set AP’s info which will be connect by ESP8266.|  
 
 **Parameter description：**  
