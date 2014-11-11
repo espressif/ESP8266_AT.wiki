@@ -1,9 +1,9 @@
 ### AT+CWMODE - WIFI mode（station/softAP/station+softAP）
   
-|Type|Instruction|Response|  
-|-----|:-----:|:-----:|  
-|Query|AT+CWMODE?|+CWMODE:mode   OK|  
-|Execute|AT+CWMODE=mode|OK|  
+|Type|Instruction|Response|Function|  
+|-----|:-----:|:-----:|-----|  
+|Query|AT+CWMODE?|+CWMODE:mode   OK|Query AP’s info which is connect by ESP8266.|   
+|Execute|AT+CWMODE=mode|OK|Set AP’s info which will be connect by ESP8266.|   
 
 **Parameter Description**    
 mode：  
