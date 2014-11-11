@@ -9,8 +9,8 @@ Each instruction maybe contains four types of AT commands.
 
   
 Note:   
-1. Not all AT instruction has four commands.  
-1. [] = default value, not required or may not appear   
-1. String values require double quotation marks, for example:  AT+CWSAP=“ESP756190”,”21030826”,1,4  
-1. Baud rate = 115200    
-1. AT instruction ends with “\r\n”   
+1. Not all AT instruction has four commands.
+1. [] = default value, not required or may not appear
+1. String values require double quotation marks, for example:  AT+CWSAP=“ESP756190”,”21030826”,1,4
+1. Baud rate = 115200
+1. AT instruction ends with “\r\n”
