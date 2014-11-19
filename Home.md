@@ -28,3 +28,7 @@ More information in [Espressif BBS](http://bbs.espressif.com/)
 * Wake up and transmit packets in < 2ms
 * Standby power consumption of < 1.0mW (DTIM3)
 * Operating temperature range -40C ~ 125C
+
+## What is this ESP8266 AT
+* ESP8266 connects to another MCU by UART
+* The MCU send AT+CMD through UART to control ESP8266 
