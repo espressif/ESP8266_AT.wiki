@@ -4,6 +4,6 @@
 |-----|:-----:|:-----:|  
 |set|ATE|OK|  
   
-**Parameter description**  
+**Description**  
 ATE0  :  Disable echo  
 ATE1  :  Enable echo  
