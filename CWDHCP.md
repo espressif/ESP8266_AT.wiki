@@ -2,7 +2,7 @@
     
 |Type|Instruction|Response|    
 |-----|:-----:|:-----:|     
-|Set|AT+CWDHCP=mode,en|   
+|Set|AT+CWDHCP=mode,en|OK|    
  
 
 **Parameter Description**    
