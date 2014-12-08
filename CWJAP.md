@@ -8,3 +8,8 @@
 **Parameter description：**  
 ssid：  string, AP’s SSID   
 pwd：  string, MAX: 64 bytes  
+  
+
+**Example：**   
+AT+CWJAP="wifi-1","12345678"  
+  
