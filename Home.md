@@ -10,7 +10,19 @@ More information in [Espressif BBS](http://bbs.espressif.com/)
 * In folder "bin",   
  sub-folder "newest" keeps the latest bin which just be generated,    
  sub-folder "v0.20" keeps the official released bin of version 0.20.   
-
+  
+## Compile  
+Using command: **./gen_misc_plus.sh 1**  
+  
+    
+## Download  
+* boot.bin, downloads to flash 0x00000
+  
+* user1.bin, downloads to flash 0x01000
+  
+* blank.bin, downloads to flash 0x7E000  
+  
+  
 ## What is this ESP8266
 * Its a wireless [SoC](https://en.wikipedia.org/wiki/System_on_a_chip)
 * It has GPIO, I2C, ADC, SPI, PWM and some more
