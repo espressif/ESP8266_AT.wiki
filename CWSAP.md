@@ -14,3 +14,7 @@ ecn:
       2  WPA_PSK  
       3  WPA2_PSK  
       4  WPA_WPA2_PSK  
+  
+
+**Example**  
+AT+CWSAP="esp_123","1234567890",5,3  
