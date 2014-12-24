@@ -3,7 +3,7 @@
 Notice: 
 AT compilation is based on the correspondence SDK, we need to copy all files in "at" to folder "app" of sdk to compile.
 
-Get [compiler](http://bbs.espressif.com/viewtopic.php?f=5&t=2) from Espressif BBS.
+Get [compiler](http://bbs.espressif.com/viewtopic.php?f=21&t=86) from Espressif BBS.
 
 Get correspondence [SDK](http://bbs.espressif.com/viewforum.php?f=5) from Espressif BBS
 
