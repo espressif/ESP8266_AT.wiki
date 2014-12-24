@@ -8,7 +8,7 @@ Get [compiler](http://bbs.espressif.com/viewtopic.php?f=5&t=2) from Espressif BB
 Get correspondence [SDK](http://bbs.espressif.com/viewforum.php?f=5) from Espressif BBS
 
 ## Compilation Steps:
-1. Run gen_misc_plus.sh 1 to generate user1.bin at “\esp_iot_sdk\bin\upgrade".
+1. Run "gen_misc_plus.sh 1" to generate user1.bin at “\esp_iot_sdk\bin\upgrade".
 1. Run "gen_misc_plus.sh 2" to generate user2.bin at "\esp_iot_sdk\bin\upgrade".
 
 ## Download:
