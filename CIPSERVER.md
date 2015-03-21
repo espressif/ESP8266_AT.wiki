@@ -1,14 +1,14 @@
-### AT+ CIPSERVER – Configure as server   
+### AT+CIPSERVER – Configure as server   
 
-|Type|Instruction|Response|Function  
-|-----|:-----:|:-----:|-----|  
-|Set|AT+CIPSERVER=mode[,port]|OK|Configure ESP8266 as server   
+|Type|Instruction|Response|Function|  
+|-----|:------|:-----:|-----|  
+|Set|AT+CIPSERVER=`mode`[,`port`]|OK|Configure ESP8266 as server   
 
 **Parameter description：**  
-mode:  
- 0  Delete server (need to follow by restart)  
-1	Create server  
-port: port number, default is 333  
+ - `mode`:  
+  - 0:  Delete server (need to follow by restart)  
+  - 1:	Create server  
+ - `port`: port number, default is 333  
   
 **NOTE**  
 1. Server can only be created when AT+CIPMUX=1  
