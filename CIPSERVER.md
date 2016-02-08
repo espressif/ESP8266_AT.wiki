@@ -12,5 +12,5 @@
   
 **NOTE**  
 1. Server can only be created when AT+[CIPMUX](CIPMUX)=1  
-1. Server monitor will automatically be created when Server is created.  
-1. When a client is connected to the server, it will take up one connection，and be provided an ID  
+2. Server monitor will automatically be created when Server is created.  
+3. When a client is connected to the server, it will take up one connection，and be provided an ID  
