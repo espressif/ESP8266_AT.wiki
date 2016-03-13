@@ -11,6 +11,6 @@ mode
 1 : set ESP8266 station  
 2 : set both softAP and station  
 en  
-0 : Enable DHCP  
-1 : Disable DHCP  
+0 : Disable DHCP  
+1 : Enable DHCP  
   
