@@ -9,4 +9,4 @@
  - `id`: 0-4, id of connection   
  - `type`: string, “TCP” or “UDP”   
  - `addr`: string, remote ip   
- - `port`: string, remote port   
+ - `port`: integer, remote port   
