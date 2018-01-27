@@ -6,9 +6,9 @@
 |Set|AT+CIPSEND=`id`,`length`|SEND OK|Set length of the data that will be sent. For normal send (multiple connection).  
 |Execute|AT+CIPSEND||Send data.  
   
-After command is executed “__>__” is returned to indicate 'ready to accept data of specified <length>'. 
+After command is executed “__>__” is returned to indicate 'ready to accept data of specified _length_'. 
 
-Send data of designated <length>. When data length defined by <length> is met, the transmission of data starts.
+Send data of designated _length_. When data length defined by _length_ is met, the transmission of data starts.
 If the connection cannot be established or gets disrupted during data transmission, the system returns: ERROR
 
 If data is transmitted successfully, the system returns: SEND OK
