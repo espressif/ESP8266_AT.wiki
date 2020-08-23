@@ -2,5 +2,5 @@
 
 |Type|Instruction|Response|
 |-----|:-----:|:-----:|
-|execute|AT+RST|OK|
+|Execute|AT+RST|OK|
 
