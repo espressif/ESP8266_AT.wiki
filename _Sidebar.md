@@ -9,6 +9,7 @@
   > [[ATE|ATE]]  
  * [[WIFI Function AT|wifi_at_9000902]]  
   > [[AT+CWMODE|CWMODE]]  
+  > [[AT+CWJAP|CWJAP]]
   > [[AT+CWLAP|CWLAP]]  
   > [[AT+CWQAP|CWQAP]]  
   > [[AT+CWSAP|CWSAP]]  
