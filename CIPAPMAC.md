@@ -2,11 +2,11 @@
   
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|  
-|Query|AT+CIPAPMAC?|+CIPAPMAC:mac   OK|Get mac address of ESP8266 softAP.|   
+|Query|AT+CIPAPMAC?|+CIPAPMAC:_mac_   OK|Get mac address of ESP8266 softAP.|   
 |Set|AT+CIPAPMAC=mac|OK|Set mac of ESP8266 softAP.|   
 
 **Parameter Description**     
-mac： string, mac address of ESP8266 softAP.  
+_mac_： string - MAC address of ESP8266 softAP.  
   
   
 **Example**    
