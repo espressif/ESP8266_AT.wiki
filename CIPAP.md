@@ -3,7 +3,7 @@
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|  
 |Query|AT+CIPAP?|+CIPAP:ip   OK|Get ip address of ESP8266 softAP.|   
-|Execute|AT+CIPAP=ip|OK|Set ip addr of ESP8266 softAP.|   
+|Set|AT+CIPAP=ip|OK|Set ip addr of ESP8266 softAP.|   
 
 **Parameter Description**     
 ip： string, ip address of ESP8266 softAP.  
