@@ -2,7 +2,7 @@
 
 |Type|Instruction|Response|Function  
 |-----|:-----:|:-----:|-----|  
-|execute|AT+CIPSTATUS|STATUS:stat +CIPSTATUS:id,type,addr,port,tetype OK|Get information about connection.  
+|Execute|AT+CIPSTATUS|STATUS:stat +CIPSTATUS:id,type,addr,port,tetype OK|Get information about connection.  
   
 **Parameter description：**  
  - stat：   
