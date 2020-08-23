@@ -3,7 +3,7 @@
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|  
 |Query|AT+CWMODE?|+CWMODE:mode   OK|Query AP’s info which is connect by ESP8266.|   
-|Set|AT+CWMODE=mode|OK|Set AP’s info which will be connect by ESP8266.|   
+|Set|AT+CWMODE=mode|OK / ERROR|Set AP’s info which will be connect by ESP8266.|   
 
 **Parameter Description**    
 mode：  
