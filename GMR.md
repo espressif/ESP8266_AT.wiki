@@ -2,4 +2,4 @@
   
 |Type|Instruction|Response|Parameter|
 |-----|:-----:|:-----:|-----|
-|execute|AT+GMR|number OK| number:version info, length:8 bytes
+|execute|AT+GMR|number OK| number: AT version & SDK version
