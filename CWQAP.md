@@ -2,4 +2,4 @@
   
 |Type|Instruction|Response|Function  
 |-----|:-----:|:-----:|-----|  
-|execute|AT+CWQAP|OK|Disconnect from AP  
+|Execute|AT+CWQAP|OK|Disconnect from AP  
