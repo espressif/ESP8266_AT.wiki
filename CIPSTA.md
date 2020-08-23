@@ -3,7 +3,7 @@
 |Type|Instruction|Response|Function|  
 |-----|:-----:|:-----:|-----|  
 |Query|AT+CIPSTA?|+CIPSTA:ip   OK|Get ip address of ESP8266 station.|   
-|Execute|AT+CIPSTA=ip|OK|Set ip addr of ESP8266 station.|   
+|Set|AT+CIPSTA=ip|OK|Set ip addr of ESP8266 station.|   
 
 **Parameter Description**     
 ip： string, ip address of ESP8266 station.  
