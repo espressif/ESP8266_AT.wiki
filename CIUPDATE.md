@@ -2,7 +2,7 @@
 
 |Type|Instruction|Response|Function|  
 |-----|:------|:-----:|-----|  
-|execute|AT+CIUPDATE|+CIPUPDATE:`n` OK|Start update through network   
+|Execute|AT+CIUPDATE|+CIPUPDATE:`n` OK|Start update through network   
 
 **Parameter description：**  
  -`n`:  
