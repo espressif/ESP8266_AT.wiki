@@ -2,7 +2,7 @@
   
 |Type|Instruction|Response|Parameter|  
 |-----|:-----:|:-----:|-----|  
-|set|AT+GSLP=time|time OK| time : ms , set the sleep time of ESP8266 in ms.   
+|set|AT+GSLP=time|OK| time : ms , set the sleep time of ESP8266 in ms.   
   
 ESP8266 will wake up after X ms in deep-sleep.  
   
