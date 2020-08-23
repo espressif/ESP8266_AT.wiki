@@ -2,4 +2,4 @@
   
 |Type|Instruction|Response|Parameter|
 |-----|:-----:|:-----:|-----|
-|execute|AT+GMR|number OK| number: AT version & SDK version
+|Execute|AT+GMR|number OK| number: AT version & SDK version
