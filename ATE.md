@@ -2,7 +2,7 @@
     
 |Type|Instruction|Response|  
 |-----|:-----:|:-----:|  
-|set|ATE|OK|  
+|Set|ATE|OK|  
   
 **Description**  
 ATE0  :  Disable echo  
